@@ -1,4 +1,4 @@
-<div align="center">
+<div align="Center">
 
 # 🎉 Congratulations Tyler-Hector! 🎉
 
@@ -6,7 +6,7 @@
 
 ### 🌟 You've successfully completed the exercise! 🌟
 
-## 🚀 Share Your Success!
+## 🚀 Share Your success!
 
 **Show off your new built skills and inspire others!**
 
