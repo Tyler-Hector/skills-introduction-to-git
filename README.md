@@ -6,7 +6,7 @@
 
 ### 🌟 You've successfully completed the exercise! 🌟
 
-## 🚀 Share Your success!
+## 🚀 Share Your Success!
 
 **Show off your new built skills and inspire others!**
 
